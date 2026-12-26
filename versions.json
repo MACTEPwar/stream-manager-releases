@@ -1,5 +1,23 @@
 {
-  "plugins": [],
+  "plugins": [
+    {
+      "id": "tournament",
+      "name": "Турнир",
+      "tabTitle": "Турнир",
+      "description": "Турнирная сетка: настройка в своей программе, запуск, счёт и экраны прямо отсюда.",
+      "icon": "trophy",
+      "version": "0.9.0",
+      "minApp": "1.21.0",
+      "exe": "Tournament.exe",
+      "pages": {
+        "tab": "ui/tab.html",
+        "pult": "ui/pult.html"
+      },
+      "url": "https://github.com/MACTEPwar/stream-manager-releases/releases/download/tournament-v0.9.0/tournament-0.9.0.zip",
+      "size": 171519824,
+      "sha256": "528f7e05e53d65773ceb9d8bc3ca538ebf49b503c0e955b1b98866d9d9dcd26f"
+    }
+  ],
   "app": {
     "version": "1.22.0",
     "url": "https://github.com/MACTEPwar/stream-manager-releases/releases/download/app-v1.22.0/StreamManager-1.22.0.zip",
