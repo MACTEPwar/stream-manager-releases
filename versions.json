@@ -1,3 +1,9 @@
 {
-  "plugins": []
+  "plugins": [],
+  "app": {
+    "version": "1.22.0",
+    "url": "https://github.com/MACTEPwar/stream-manager-releases/releases/download/app-v1.22.0/StreamManager-1.22.0.zip",
+    "size": 74120935,
+    "sha256": "76993d4c314a0fb967e9ece52b6e1e9d1ed7dc96f9cbc726fedb447fc7c3f2b2"
+  }
 }
