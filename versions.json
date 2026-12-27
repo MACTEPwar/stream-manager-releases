@@ -19,9 +19,9 @@
     }
   ],
   "app": {
-    "version": "1.23.0",
-    "url": "https://github.com/MACTEPwar/stream-manager-releases/releases/download/app-v1.23.0/StreamManager-1.23.0.zip",
-    "size": 74139993,
-    "sha256": "4daa61b1603243b9aaa4953ef9419337f458315c44f66186d23dc9d43f6f8571"
+    "version": "1.23.1",
+    "url": "https://github.com/MACTEPwar/stream-manager-releases/releases/download/app-v1.23.1/StreamManager-1.23.1.zip",
+    "size": 74140841,
+    "sha256": "e0262280ddfbc72d97d176b6b1e8b8f0e8c38e6571296d4b0f1507a9895056d6"
   }
 }
